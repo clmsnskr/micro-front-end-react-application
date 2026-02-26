@@ -37,6 +37,6 @@
   },
   "devDependencies": {
     "@craco/craco": "^6.4.3",
-    "webpack": "^5.68.0"
+    "webpack": "^5.105.2"
   }
 }
